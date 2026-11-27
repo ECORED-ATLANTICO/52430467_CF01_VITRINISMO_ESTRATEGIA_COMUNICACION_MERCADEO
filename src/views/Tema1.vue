@@ -97,7 +97,7 @@
         .crd_hover_txt(data-aos="flip-left")
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema1/img_12.png", alt="alt")
+              img(src="@/assets/curso/tema1/img_12.png", alt="")
           .crd_hover_txt--body
             h4.text-center.mb-3 Atracción visual
             p.mb-3 Permite captar la atención del consumidor mediante colores, iluminación y elementos decorativos que generan interés por los productos exhibidos. Una adecuada presentación visual favorece el ingreso de clientes al establecimiento comercial.
@@ -105,7 +105,7 @@
         .crd_hover_txt(data-aos="flip-left")
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema1/img_13.png", alt="alt")
+              img(src="@/assets/curso/tema1/img_13.png", alt="")
           .crd_hover_txt--body
             h4.text-center.mb-3 Comunicación visual
             p.mb-3 Facilita la transmisión de mensajes comerciales relacionados con promociones, productos e identidad de marca. A través de vitrinas organizadas, las empresas fortalecen la interacción con el consumidor dentro del punto de venta.
@@ -113,7 +113,7 @@
         .crd_hover_txt(data-aos="flip-left")
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema1/img_14.png", alt="alt")
+              img(src="@/assets/curso/tema1/img_14.png", alt="")
           .crd_hover_txt--body
             h4.text-center.mb-3 Diferenciación comercial
             p.mb-3 Ayuda a destacar el establecimiento frente a la competencia mediante exhibiciones creativas y organización visual estratégica, fortaleciendo el reconocimiento de marca en el mercado.
@@ -121,7 +121,7 @@
         .crd_hover_txt(data-aos="flip-left")
           .crd_hover_txt--img
             figure
-              img(src="@/assets/curso/tema1/img_15.png", alt="alt")
+              img(src="@/assets/curso/tema1/img_15.png", alt="")
           .crd_hover_txt--body
             h4.text-center.mb-3 Ventas
             p.mb-3 Constituyen uno de los principales beneficios del vitrinismo, debido a que una adecuada exhibición influye en la decisión de compra y estimula el consumo dentro del establecimiento comercial.

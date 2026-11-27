@@ -46,7 +46,7 @@ export default {
             { id: 'd', texto: 'Sustituir las ventas.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! El escaparatismo fortalece la comunicación visual y permite atraer la atención de los consumidores hacia los productos y marcas.',
+            ' El escaparatismo fortalece la comunicación visual y permite atraer la atención de los consumidores hacia los productos y marcas.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -79,7 +79,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! El escaparatismo moderno incorpora recursos tecnológicos y experiencias visuales para mejorar la interacción con el consumidor.',
+            ' El escaparatismo moderno incorpora recursos tecnológicos y experiencias visuales para mejorar la interacción con el consumidor.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -108,7 +108,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! El <em>merchandising</em> busca incrementar la visibilidad de los productos y estimular las ventas dentro del punto de venta.',
+            ' El <em>merchandising</em> busca incrementar la visibilidad de los productos y estimular las ventas dentro del punto de venta.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -125,7 +125,7 @@ export default {
             { id: 'd', texto: 'Vertical.', esCorrecta: true },
           ],
           mensaje_correcto:
-            '¡Correcto! La exhibición vertical organiza los productos de arriba hacia abajo para facilitar su visualización por parte del consumidor.',
+            ' La exhibición vertical organiza los productos de arriba hacia abajo para facilitar su visualización por parte del consumidor.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -150,7 +150,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La iluminación permite destacar productos, generar ambientes atractivos y fortalecer la experiencia visual del cliente.',
+            ' La iluminación permite destacar productos, generar ambientes atractivos y fortalecer la experiencia visual del cliente.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -175,7 +175,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La percepción visual estudia la forma en que las personas interpretan imágenes, colores y demás estímulos visuales.',
+            ' La percepción visual estudia la forma en que las personas interpretan imágenes, colores y demás estímulos visuales.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -191,7 +191,7 @@ export default {
             { id: 'd', texto: 'Inventario.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! El color es uno de los principales elementos de los fundamentos visuales utilizados en vitrinas y exhibiciones comerciales.',
+            ' El color es uno de los principales elementos de los fundamentos visuales utilizados en vitrinas y exhibiciones comerciales.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -215,7 +215,7 @@ export default {
             { id: 'd', texto: 'Sustituir la publicidad.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! La teoría visual facilita la organización estratégica de los elementos para mejorar la comunicación comercial.',
+            ' La teoría visual facilita la organización estratégica de los elementos para mejorar la comunicación comercial.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -232,7 +232,7 @@ export default {
             { id: 'd', texto: 'Figura-fondo.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! La ley de semejanza permite agrupar visualmente elementos que comparten características similares.',
+            ' La ley de semejanza permite agrupar visualmente elementos que comparten características similares.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -252,7 +252,7 @@ export default {
             { id: 'd', texto: 'Área de descarga.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! Las zonas calientes son espacios con alta circulación de clientes y gran potencial comercial.',
+            ' Las zonas calientes son espacios con alta circulación de clientes y gran potencial comercial.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -272,7 +272,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! El escaparatismo digital utiliza pantallas, recursos interactivos y tecnologías visuales para atraer consumidores.',
+            ' El escaparatismo digital utiliza pantallas, recursos interactivos y tecnologías visuales para atraer consumidores.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -305,7 +305,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! La comunicación visual transmite mensajes comerciales mediante imágenes, colores y recursos gráficos.',
+            ' La comunicación visual transmite mensajes comerciales mediante imágenes, colores y recursos gráficos.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -322,7 +322,7 @@ export default {
             { id: 'd', texto: 'Cámara de Comercio.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! Apple Store es reconocida por aplicar principios de teoría visual y organización estratégica de espacios comerciales.',
+            ' Apple Store es reconocida por aplicar principios de teoría visual y organización estratégica de espacios comerciales.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -350,7 +350,7 @@ export default {
             { id: 'd', texto: 'Sustituir la iluminación.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! Los colores pueden generar emociones, influir en la percepción y captar la atención de los consumidores.',
+            ' Los colores pueden generar emociones, influir en la percepción y captar la atención de los consumidores.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -374,7 +374,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! El <em>merchandising</em> promocional utiliza ofertas, material publicitario y exhibiciones para estimular la compra.',
+            ' El <em>merchandising</em> promocional utiliza ofertas, material publicitario y exhibiciones para estimular la compra.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -391,7 +391,7 @@ export default {
             { id: 'd', texto: 'Simetría.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! La ley de cierre explica la capacidad del cerebro para completar visualmente figuras incompletas.',
+            ' La ley de cierre explica la capacidad del cerebro para completar visualmente figuras incompletas.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -408,7 +408,7 @@ export default {
             { id: 'd', texto: 'Contratación de personal.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! Los colores y la iluminación influyen directamente en el comportamiento visual y las decisiones de compra.',
+            ' Los colores y la iluminación influyen directamente en el comportamiento visual y las decisiones de compra.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -425,7 +425,7 @@ export default {
             { id: 'd', texto: 'Financiera.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! Las exhibiciones temáticas se utilizan para destacar campañas, temporadas o eventos comerciales específicos.',
+            ' Las exhibiciones temáticas se utilizan para destacar campañas, temporadas o eventos comerciales específicos.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -445,7 +445,7 @@ export default {
             { id: 'd', texto: 'Gestionar pagos.', esCorrecta: false },
           ],
           mensaje_correcto:
-            '¡Correcto! La vitrina comercial tiene como propósito atraer consumidores y destacar productos estratégicos.',
+            ' La vitrina comercial tiene como propósito atraer consumidores y destacar productos estratégicos.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
@@ -478,7 +478,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Correcto! El vitrinismo es una estrategia de mercadeo que fortalece la comunicación comercial y favorece las ventas.',
+            ' El vitrinismo es una estrategia de mercadeo que fortalece la comunicación comercial y favorece las ventas.',
           mensaje_incorrecto:
             'Revise nuevamente el contenido del componente formativo.',
         },
